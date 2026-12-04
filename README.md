@@ -1,12 +1,12 @@
 # Hi, I'm Zeeshan Ahmad 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Junior+MERN+Stack+Developer;React+%7C+React+Native+%7C+Node.js;Web+%26+Mobile+Apps+that+feel+great)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=MERN+Stack+Developer;React+%7C+React+Native+%7C+Node.js;Web+%26+Mobile+Apps+that+feel+great)](https://git.io/typing-svg)
 
-Junior MERN Stack Developer at XCATALYST, Lahore — building full-stack web & mobile apps with React, React Native, NestJS and TypeScript, with AI integration.
+MERN Stack Developer at XCATALYST, Lahore — building full-stack web & mobile apps with React, React Native, NestJS and TypeScript, with AI integration.
 
 ## 💼 Experience
 
-- **Junior MERN Stack Developer — XCATALYST Software Company** | Jul 2025 – Present, Lahore
+- **MERN Stack Developer — XCATALYST Software Company** | Jul 2025 – Present, Lahore
   Building and maintaining full-stack MERN apps, NestJS + TypeScript, React Native / Kotlin Multiplatform mobile apps, and Unity 3D environments, with AI integration.
 - **Web Developer Intern — Punjab Information Technology Board (PITB)** | Jul 2024 – Dec 2024, Lahore
   Built responsive web apps, a React weather app with real-time API, and a full-stack React + Node.js CRUD app.
@@ -27,10 +27,9 @@ Junior MERN Stack Developer at XCATALYST, Lahore — building full-stack web & m
 
 | Area | Tools |
 |---|---|
-| Language | TypeScript |
-| Frontend | React, React Native, Tailwind CSS |
-| Backend | Node.js, NestJS |
-| Data / Cloud | MongoDB, Firebase |
+| Languages | JavaScript, TypeScript, Python, C++, Kotlin, C# |
+| Frameworks & Libraries | React, Next.js, React Native, Node.js, Express.js, NestJS, Kotlin Multiplatform, Jetpack Compose, Tailwind CSS |
+| Tools & Technologies | MongoDB, REST APIs, Unity, Git, GitHub, Postman, JIRA, Slack, Trello, Google Colab |
 
 ## 🏆 Certifications & Awards
 
